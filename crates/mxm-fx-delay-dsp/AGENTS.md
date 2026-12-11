@@ -5,8 +5,7 @@ Parent: [`../../AGENTS.md`](../../AGENTS.md)
 # Purpose
 
 Framework-free DSP for `mxm-fx-delay`: Clean, Vintage digital and Tape engines over Standard,
-Dual and Ping-pong routing, with explicit Repitch, Fade and Jump time changes. Evidence and product
-boundary are `../../plans/plan-mxm-fx-delay.md` (`plans/plan-mxm-fx-delay.md` in the private archive) and
+Dual and Ping-pong routing, with explicit Repitch, Fade and Jump time changes. The evidence is
 `research:effects/delay-effects.md`.
 
 # Ownership

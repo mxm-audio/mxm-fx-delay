@@ -1,8 +1,7 @@
 # mxm-fx-delay — interface brief
 
-**Status:** implementation brief, written before editor code. Product architecture is
-`../../plans/plan-mxm-fx-delay.md` (`plans/plan-mxm-fx-delay.md` in the private archive); this answers design-system
-§14 and does not reopen its DSP decisions.
+**Status:** implementation brief, written before editor code. It answers design-system §14 and does
+not reopen the product's DSP decisions.
 
 ## 1. Primary task
 

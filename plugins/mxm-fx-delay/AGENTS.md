@@ -8,8 +8,7 @@ The `mxm-fx-delay` CLAP effect: permanent parameters and identity, host tempo ad
 presets, control map, telemetry and five-card editor around
 [`crates/mxm-fx-delay-dsp`](../../crates/mxm-fx-delay-dsp/AGENTS.md).
 
-Product architecture: `../../plans/plan-mxm-fx-delay.md` (`plans/plan-mxm-fx-delay.md` in the private archive). UI
-brief: [`../../docs/briefs/mxm-fx-delay.md`](../../docs/briefs/mxm-fx-delay.md).
+UI brief: [`../../docs/briefs/mxm-fx-delay.md`](../../docs/briefs/mxm-fx-delay.md).
 
 # Ownership
 
