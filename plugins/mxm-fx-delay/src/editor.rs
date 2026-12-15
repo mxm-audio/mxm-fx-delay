@@ -7,7 +7,7 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 use egui::Ui;
-use mxm_ui::space::SPACE_5;
+use mxm_ui::space::GUTTER;
 use mxm_ui::theme::Tokens;
 use nice_plug::context::gui::GuiContext;
 use nice_plug::prelude::*;
@@ -16,9 +16,9 @@ use crate::params::MxmFxDelayParams;
 use crate::telemetry::Telemetry;
 
 // The quarter-4K budget hugged to the five cards (`plans/plan-editor-standard.md` F1), held below.
-const REFERENCE: (u32, u32) = (1287, 412);
+const REFERENCE: (u32, u32) = (1184, 352);
 // One card wide: the widest computed floor (Character's, its Model cells) and the gutters.
-const MINIMUM: (u32, u32) = (392, 360);
+const MINIMUM: (u32, u32) = (392, 352);
 
 pub type MxmFxDelayEditor = mxm_editor::Editor<MxmFxDelayApp>;
 pub use mxm_preset::PresetUi;
@@ -110,7 +110,7 @@ pub fn panel(
         .frame(
             egui::Frame::new()
                 .fill(tokens.canvas)
-                .inner_margin(egui::Margin::same(SPACE_5 as i8)),
+                .inner_margin(egui::Margin::same(GUTTER as i8)),
         )
         .show(ui, |ui| {
             sections::cards(
@@ -279,7 +279,7 @@ mod tests {
             .into_iter()
             .map(|item| item.card)
             .collect();
-        assert!(MINIMUM.0 as f32 >= mxm_ui::flow::minimum_width(&cards) + 2.0 * SPACE_5);
+        assert!(MINIMUM.0 as f32 >= mxm_ui::flow::minimum_width(&cards) + 2.0 * GUTTER);
     }
 
     #[test]
